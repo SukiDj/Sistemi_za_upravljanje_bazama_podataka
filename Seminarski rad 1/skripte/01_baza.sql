@@ -1,0 +1,9 @@
+-- 01: kreiranje baze (SQL Server 2025 Enterprise Developer, CU10)
+USE master;
+GO
+CREATE DATABASE SUBP_Seminarski1;
+GO
+ALTER DATABASE SUBP_Seminarski1 SET RECOVERY SIMPLE;
+ALTER DATABASE SUBP_Seminarski1 MODIFY FILE (NAME = SUBP_Seminarski1,     SIZE = 4GB, FILEGROWTH = 512MB);
+ALTER DATABASE SUBP_Seminarski1 MODIFY FILE (NAME = SUBP_Seminarski1_log, SIZE = 2GB, FILEGROWTH = 512MB);
+GO
